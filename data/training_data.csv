@@ -1,0 +1,19 @@
+text,label
+be my teacher,teaching
+teach me pls,teaching
+guide me in studies,teaching
+i want to learn,teaching
+be my sir,persona
+be my friend,persona
+be my mentor,persona
+be my love,persona
+what is python,explanation
+explain binary search,explanation
+define operating system,explanation
+generate image of studies,image_generation
+create image of apple,image_generation
+make image of person thinking,image_generation
+add banana to image,image_editing
+improve this picture,image_editing
+write python program,programming
+create java code,programming

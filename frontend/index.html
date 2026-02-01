@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prompt Debugger Pro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- LEFT SIDEBAR (HISTORY) -->
+  <aside class="sidebar">
+    <h2>🕒 History</h2>
+    <ul id="historyList"></ul>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <header>
+      <h1>🚀 Prompt Debugger System</h1>
+      <p>Convert weak prompts into detailed AI-ready prompts</p>
+    </header>
+
+    <textarea id="prompt" placeholder="Enter your prompt here..."></textarea>
+
+    <button onclick="generatePrompt()">⚡ Generate Prompt</button>
+
+    <!-- LOADING BAR -->
+    <div id="loader" class="loader hidden">
+      <div class="progress-bar"></div>
+      <span>Optimizing prompt…</span>
+    </div>
+
+    <!-- OUTPUT -->
+    <pre id="output"></pre>
+
+    <button id="copyBtn" class="copy-btn hidden" onclick="copyPrompt()">📋 Copy Prompt</button>
+    <p id="copyStatus"></p>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
